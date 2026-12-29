@@ -16,6 +16,7 @@ mon-garage/privacy/index.html   https://schmitech-fr.github.io/mon-garage/privac
 hopssh/privacy/index.html       https://schmitech-fr.github.io/hopssh/privacy/
 coach/privacy/index.html        https://schmitech-fr.github.io/coach/privacy/
 my-devops/privacy/index.html    https://schmitech-fr.github.io/my-devops/privacy/
+rempart/privacy/index.html      https://schmitech-fr.github.io/rempart/privacy/
 ```
 
 ## Every page is in French and English
@@ -47,6 +48,7 @@ which is the right trade for a site of three pages.
 | `hopssh/privacy/index.html` | `mobile/docs/privacy/index.html` in the private `hopssh` repository |
 | `coach/privacy/index.html` | `docs/store/privacy-policy.html` in the private `coach` repository |
 | `my-devops/privacy/index.html` | `docs/store/privacy-policy.html` in the private `my-devops` repository |
+| `rempart/privacy/index.html` | `docs/store/privacy-policy.html` in the private `rempart` repository |
 
 The claims a policy makes are checkable against the code that makes them true —
 that is why the source lives next to it. Edit there, copy the file over, push
